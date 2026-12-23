@@ -1,0 +1,13 @@
+{
+  "name": "Android Emulator (noVNC)",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "Android Screen (noVNC)",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
